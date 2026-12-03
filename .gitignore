@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+logs/
+outputs/
+wandb/
+_build/
+_isaac_sim/
+.vscode/settings.json
+.DS_Store
