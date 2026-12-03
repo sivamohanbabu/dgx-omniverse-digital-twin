@@ -1,5 +1,7 @@
 # DGX 2-Day Sprint: WheeledLab, USD Composer, USD Explorer & Digital Twins
 
+![DGX Omniverse OpenUSD Digital Twin Architecture](docs/media/dgx-digital-twin-architecture.png)
+
 A focused **2-day execution guide and starter toolkit** to run **NVIDIA Isaac Lab + WheeledLab** and **Omniverse `kit-app-template` (`usd_composer` & `usd_explorer`)** on an **NVIDIA DGX** system, culminating in a working mental model and prototype of a **Digital Twin**.
 
 ---
@@ -72,6 +74,17 @@ A **Digital Twin** is not just a static 3D CAD render—it is a **physically acc
 * Full guide: [`docs/day2-composer-explorer-digital-twin.md`](docs/day2-composer-explorer-digital-twin.md)
 
 ---
+
+## Project Result Visual Templates
+
+> [!NOTE]
+> These images are **illustrative result templates** showing the expected Day 1 training outputs and Day 2 Digital Twin viewport layout. Replace them with your own live DGX screenshots/plots under `docs/media/` as you complete each milestone.
+
+### Day 1 Result Template — Headless WheeledLab RL (`RSS_DRIFT_CONFIG`)
+![Day 1 WheeledLab Headless RL Result Template](docs/media/wheeledlab-headless-rl-result.png)
+
+### Day 2 Result Template — USD Explorer & Live Digital Twin Telemetry
+![Day 2 USD Explorer Digital Twin Result Template](docs/media/usd-explorer-digital-twin-result.png)
 
 ---
 
